@@ -1,0 +1,10 @@
+# Large generated data and trained models
+data/
+models/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Jupyter generated files
+.ipynb_checkpoints/
