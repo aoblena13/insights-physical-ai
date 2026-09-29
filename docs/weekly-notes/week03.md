@@ -1,0 +1,266 @@
+\# Week 3 — Virtual Sensors
+
+
+
+\## Weekly Goal
+
+Build a virtual IMU and begin transitioning from perfect simulator ground-truth data to sensor-style measurements.
+
+
+
+\---
+
+
+
+\## Day 1 — Perfect Virtual IMU
+
+
+
+\### What I Did
+
+\- Created `src/sensors/imu.py`.
+
+\- Created a `VirtualIMU` class.
+
+\- Added IMU measurements to the scripted robot simulation.
+
+\- Used the gripper velocity from `obs\[20:23]`.
+
+\- Calculated acceleration using the change in velocity over time.
+
+\- Used a 25 Hz sampling rate, giving a time step of 0.04 seconds.
+
+\- Generated timestamps for each IMU measurement.
+
+\- Recorded:
+
+&#x20; - `ax`, `ay`, `az` — acceleration
+
+&#x20; - `gx`, `gy`, `gz` — angular velocity
+
+\- Stored each IMU measurement in `imu\_rows`.
+
+\- Converted the measurements into a Pandas DataFrame.
+
+\- Saved the data to:
+
+&#x20; `data/raw/EXP-IMU-001/imu.csv`
+
+\- Verified the output contained 50 rows and 7 columns.
+
+
+
+\### Key Concepts I Learned
+
+
+
+\#### Virtual IMU
+
+A virtual IMU simulates the measurements that an IMU on a physical robot would produce.
+
+
+
+The IMU output currently contains:
+
+
+
+`timestamp, ax, ay, az, gx, gy, gz`
+
+
+
+\#### Acceleration from Velocity
+
+Acceleration can be estimated using: a = (current velocity - previous velocity) / dt
+
+The IMU therefore needs to remember the previous velocity measurement.
+
+For the first measurement, there is no previous velocity, so acceleration is initialized to zero.
+
+
+
+\#### Sampling Rate
+
+The simulation runs at 25 Hz.
+
+dt = 1 / 25 = 0.04 seconds
+
+Therefore, the IMU produces a measurement every 0.04 seconds.
+
+
+
+\#### Sensor Data vs. Ground Truth
+
+Ground truth represents what actually happened in the simulator.
+
+Sensor data represents what a robot's sensors would report about what happened.
+
+The virtual IMU begins creating this separation between simulator ground truth and robot sensor measurements.
+
+
+
+\### Problems / Challenges
+
+\- I had to make sure `imu\_rows.append(imu\_measurement)` was inside the simulation loop. Otherwise, every simulation step would not be recorded.
+
+\- I initially needed to understand why the IMU stores `previous\_velocity`. It is necessary because acceleration depends on the change between two velocity measurements.
+
+\- The Fetch observation velocity values have simulator-specific scaling, so the current acceleration values should not yet be treated as calibrated physical m/s².
+
+\- For this experiment, gripper angular velocity was set to zero because the scripted motion does not rotate the gripper. This will need to change if rotational motion is introduced.
+
+
+
+\### Files Created
+
+\- `src/sensors/imu.py`
+
+\- `data/raw/EXP-IMU-001/imu.csv`
+
+
+
+\### Files Modified
+
+\- `scripts/run\_scripted\_robot.py`
+
+
+
+\### Biggest Takeaway
+
+Today I built the bridge between simulation ground truth and virtual sensor data. Instead of only recording what the simulator knows, I can now generate a time-series dataset representing what an IMU attached to the robot would report.
+
+
+
+\---
+
+
+
+\## Day 2
+
+
+
+\### What I Did
+
+
+
+\### Key Concepts I Learned
+
+
+
+\### Problems / Challenges
+
+
+
+\### Files Created / Modified
+
+
+
+\### Biggest Takeaway
+
+
+
+\---
+
+
+
+\## Day 3
+
+
+
+\### What I Did
+
+
+
+\### Key Concepts I Learned
+
+
+
+\### Problems / Challenges
+
+
+
+\### Files Created / Modified
+
+
+
+\### Biggest Takeaway
+
+
+
+\---
+
+
+
+\## Day 4
+
+
+
+\### What I Did
+
+
+
+\### Key Concepts I Learned
+
+
+
+\### Problems / Challenges
+
+
+
+\### Files Created / Modified
+
+
+
+\### Biggest Takeaway
+
+
+
+\---
+
+
+
+\## Day 5
+
+
+
+\### What I Did
+
+
+
+\### Key Concepts I Learned
+
+
+
+\### Problems / Challenges
+
+
+
+\### Files Created / Modified
+
+
+
+\### Biggest Takeaway
+
+
+
+\---
+
+
+
+\# End-of-Week Reflection
+
+
+
+\## What I Can Do Now That I Couldn't Do Before
+
+
+
+\## Most Important Concepts
+
+
+
+\## Questions / Things to Review
+
+
+
+\## Next Week
+
