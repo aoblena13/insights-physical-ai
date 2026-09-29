@@ -134,32 +134,27 @@ Today I built the bridge between simulation ground truth and virtual sensor data
 
 
 
-\## Day 2
+### Day 2 - Sampling Frequency
 
+- Created `src/sensors/sampling.py`.
+- Added support for sensor sampling rates of 100, 50, 25, 10, and 5 Hz.
+- Created a `SensorSampler` class that determines when a virtual sensor should take a measurement.
+- Confirmed MuJoCo physics runs at a 0.002 s timestep (500 Hz), while the high-level Fetch control loop runs at 25 Hz (0.04 s).
+- Chose to sample directly from the lower-level MuJoCo simulator instead of interpolating 25 Hz observations.
+- Ran multiple virtual sensor clocks against the same MuJoCo trajectory.
+- Recorded gripper X position at each sampling frequency.
+- Verified expected sample counts over 1 second:
+  - 100 Hz: 100 samples
+  - 50 Hz: 50 samples
+  - 25 Hz: 25 samples
+  - 10 Hz: 10 samples
+  - 5 Hz: 5 samples
+- Created `results/sampling_rate_comparison.png`.
+- Observed that lower sampling rates capture less information about fast motion. At 5 Hz, the sensor largely missed the initial transient movement.
 
+#### Key takeaway
 
-\### What I Did
-
-
-
-\### Key Concepts I Learned
-
-
-
-\### Problems / Challenges
-
-
-
-\### Files Created / Modified
-
-
-
-\### Biggest Takeaway
-
-
-
-\---
-
+The physical trajectory can remain the same while the sensor's sampling frequency changes how much of that motion is observed. Higher sampling rates preserve more detail about fast changes, while lower sampling rates can miss important transient behavior.
 
 
 \## Day 3
