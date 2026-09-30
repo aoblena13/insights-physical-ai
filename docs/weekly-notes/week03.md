@@ -198,32 +198,29 @@ Gaussian noise changes the sensor measurement, not the underlying simulated moti
 
 Sensor errors can accumulate. A small accelerometer bias that seems insignificant in one measurement can produce a substantial velocity error when acceleration is integrated over time. Quantization adds another limitation by restricting measurements to discrete values.
 
-\## Day 5
+### Day 5 - Sensor Communication Effects
 
+- Created `src/sensors/communication.py`.
+- Implemented configurable packet loss using `drop_probability`.
+- Implemented configurable communication latency using `latency_ms`.
+- Implemented timestamp jitter using `timestamp_jitter_ms`.
+- Tested 10% packet loss over 1,000 measurements.
+- Created `scripts/test_sensor_stream.py` to compare normal and deliberately bad communication conditions.
+- Created `scripts/plot_communication.py`.
+- Created `results/communication_normal.png`.
+- Created `results/communication_bad.png`.
+- Created `scripts/test_complete_sensor.py` to combine sensor imperfections with communication effects.
+- Created `scripts/record_sensor_stream.py`.
+- Created `results/sensor_stream.csv`.
+- Recorded a 100 Hz sensor stream for 2 seconds.
+- Received 197 of 200 measurements, giving 1.5% packet loss in this run.
+- Measured an average communication delay of 4.985 ms.
+- Measured a minimum delay of 2.157 ms and maximum delay of 7.518 ms.
+- Measured latency standard deviation of 1.036 ms.
 
+#### Key takeaway
 
-\### What I Did
-
-
-
-\### Key Concepts I Learned
-
-
-
-\### Problems / Challenges
-
-
-
-\### Files Created / Modified
-
-
-
-\### Biggest Takeaway
-
-
-
-\---
-
+Latency determines how late a measurement arrives, while jitter determines how much that delay varies. Packet loss means some measurements never reach the controller. Even when the sensor values themselves are correct, communication timing and missing measurements affect what information the controller has available and when it has it.
 
 
 \# End-of-Week Reflection
