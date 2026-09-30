@@ -157,32 +157,25 @@ Today I built the bridge between simulation ground truth and virtual sensor data
 The physical trajectory can remain the same while the sensor's sampling frequency changes how much of that motion is observed. Higher sampling rates preserve more detail about fast changes, while lower sampling rates can miss important transient behavior.
 
 
-\## Day 3
+### Day 3 - Sensor Noise
 
+- Created `src/sensors/noise.py`.
+- Implemented configurable Gaussian noise using NumPy.
+- Created separate accelerometer and gyroscope noise controls.
+- Added four noise levels: clean, low, medium, and high.
+- Created `scripts/test_imu_noise.py` to verify noise can be applied to VirtualIMU measurements.
+- Created `scripts/compare_noise_levels.py` to evaluate 100 noisy measurements at each noise level.
+- Verified that the mean remained close to the true acceleration of 1.0 m/s² while standard deviation increased with noise level:
+  - Clean: 0.0000
+  - Low: 0.0098
+  - Medium: 0.0476
+  - High: 0.1067
+- Created `scripts/plot_noise_levels.py`.
+- Created `results/noise_distribution.png` showing the increasing measurement spread as noise increases.
 
+#### Key takeaway
 
-\### What I Did
-
-
-
-\### Key Concepts I Learned
-
-
-
-\### Problems / Challenges
-
-
-
-\### Files Created / Modified
-
-
-
-\### Biggest Takeaway
-
-
-
-\---
-
+Gaussian noise changes the sensor measurement, not the underlying simulated motion. Increasing the noise standard deviation increases the spread of measurements around the true value.
 
 
 \## Day 4
