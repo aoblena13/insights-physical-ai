@@ -178,32 +178,22 @@ The physical trajectory can remain the same while the sensor's sampling frequenc
 Gaussian noise changes the sensor measurement, not the underlying simulated motion. Increasing the noise standard deviation increases the spread of measurements around the true value.
 
 
-\## Day 4
+### Day 4 - Sensor Bias and Drift
 
+- Created `src/sensors/bias.py`.
+- Implemented constant accelerometer and gyroscope bias.
+- Added configurable bias drift rates.
+- Created `scripts/test_bias.py` to verify that bias gradually changes over time.
+- Verified accelerometer drift from 1.001 to 1.010 m/s² over 1 second using a 0.01 m/s²/s drift rate.
+- Verified gyroscope drift using a separate 0.005/s drift rate.
+- Created `scripts/test_sensor_stack.py` to combine Gaussian noise with bias/drift.
+- Created `scripts/plot_sensor_stack.py`.
+- Created `results/sensor_stack.png`.
+- Demonstrated that Gaussian noise causes rapid random variation while bias drift creates a slowly changing measurement baseline.
 
+#### Key takeaway
 
-\### What I Did
-
-
-
-\### Key Concepts I Learned
-
-
-
-\### Problems / Challenges
-
-
-
-\### Files Created / Modified
-
-
-
-\### Biggest Takeaway
-
-
-
-\---
-
+Noise and bias/drift represent different sensor imperfections. Noise produces random measurement variation, while bias drift produces a slowly changing systematic error. Combining them creates a more realistic virtual sensor measurement.
 
 
 \## Day 5
