@@ -8,7 +8,7 @@ import torch
 
 # Reuse our verified RGB features, IMU windows,
 # ground truth, and existing RGB/IMU evaluations.
-from scripts import evaluate_week8_benchmark_imu as base
+from scripts.evaluation import evaluate_week8_benchmark_imu as base
 
 
 ROOT = Path("results/week8/insights_vs_pristine")

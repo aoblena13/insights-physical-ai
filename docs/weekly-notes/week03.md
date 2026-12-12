@@ -120,7 +120,7 @@ The virtual IMU begins creating this separation between simulator ground truth a
 
 \### Files Modified
 
-\- `scripts/run\_scripted\_robot.py`
+\- `scripts/simulation/run\_scripted\_robot.py`
 
 
 
@@ -163,14 +163,14 @@ The physical trajectory can remain the same while the sensor's sampling frequenc
 - Implemented configurable Gaussian noise using NumPy.
 - Created separate accelerometer and gyroscope noise controls.
 - Added four noise levels: clean, low, medium, and high.
-- Created `scripts/test_imu_noise.py` to verify noise can be applied to VirtualIMU measurements.
-- Created `scripts/compare_noise_levels.py` to evaluate 100 noisy measurements at each noise level.
+- Created `scripts/validation/test_imu_noise.py` to verify noise can be applied to VirtualIMU measurements.
+- Created `scripts/evaluation/compare_noise_levels.py` to evaluate 100 noisy measurements at each noise level.
 - Verified that the mean remained close to the true acceleration of 1.0 m/s² while standard deviation increased with noise level:
   - Clean: 0.0000
   - Low: 0.0098
   - Medium: 0.0476
   - High: 0.1067
-- Created `scripts/plot_noise_levels.py`.
+- Created `scripts/visualization/plot_noise_levels.py`.
 - Created `results/noise_distribution.png` showing the increasing measurement spread as noise increases.
 
 #### Key takeaway
@@ -183,14 +183,14 @@ Gaussian noise changes the sensor measurement, not the underlying simulated moti
 - Created `src/sensors/bias.py`.
 - Implemented constant accelerometer and gyroscope bias.
 - Added slowly changing bias/drift rates.
-- Created `scripts/test_bias.py` to verify gradual bias drift.
+- Created `scripts/validation/test_bias.py` to verify gradual bias drift.
 - Created `src/sensors/quantization.py`.
 - Implemented configurable measurement quantization.
 - Verified values are rounded to the selected quantization step.
-- Created `scripts/test_sensor_stack.py` to combine bias/drift with Gaussian noise.
-- Created `scripts/plot_sensor_stack.py`.
+- Created `scripts/validation/test_sensor_stack.py` to combine bias/drift with Gaussian noise.
+- Created `scripts/visualization/plot_sensor_stack.py`.
 - Created `results/sensor_stack.png`.
-- Created `scripts/test_integration_drift.py`.
+- Created `scripts/validation/test_integration_drift.py`.
 - Ran a stationary test with a 0.01 m/s² accelerometer bias.
 - After 10 seconds, the stationary sensor produced an apparent velocity of 0.10 m/s due entirely to accumulated integration error.
 
@@ -205,12 +205,12 @@ Sensor errors can accumulate. A small accelerometer bias that seems insignifican
 - Implemented configurable communication latency using `latency_ms`.
 - Implemented timestamp jitter using `timestamp_jitter_ms`.
 - Tested 10% packet loss over 1,000 measurements.
-- Created `scripts/test_sensor_stream.py` to compare normal and deliberately bad communication conditions.
-- Created `scripts/plot_communication.py`.
+- Created `scripts/validation/test_sensor_stream.py` to compare normal and deliberately bad communication conditions.
+- Created `scripts/visualization/plot_communication.py`.
 - Created `results/communication_normal.png`.
 - Created `results/communication_bad.png`.
-- Created `scripts/test_complete_sensor.py` to combine sensor imperfections with communication effects.
-- Created `scripts/record_sensor_stream.py`.
+- Created `scripts/validation/test_complete_sensor.py` to combine sensor imperfections with communication effects.
+- Created `scripts/capture/record_sensor_stream.py`.
 - Created `results/sensor_stream.csv`.
 - Recorded a 100 Hz sensor stream for 2 seconds.
 - Received 197 of 200 measurements, giving 1.5% packet loss in this run.

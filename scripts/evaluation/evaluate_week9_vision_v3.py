@@ -1,8 +1,8 @@
 """Evaluate Week 9 V3 (RGB + last three executed actions) in closed loop.
 
 Place in scripts/ and run from project root in Miniforge Prompt:
-    python -m scripts.evaluate_week9_vision_v3 --episodes 3
-    python -m scripts.evaluate_week9_vision_v3 --episodes 100
+    python -m scripts.evaluation.evaluate_week9_vision_v3 --episodes 3
+    python -m scripts.evaluation.evaluate_week9_vision_v3 --episodes 100
 
 Matches the Week 9 V2 protocol: same scene, seeds, four RGB frame
 embeddings, oracle controller, 100-step horizon, and three-step privileged
@@ -21,7 +21,7 @@ import pandas as pd
 import torch
 from torch import nn
 
-from scripts import evaluate_week9_perception_control as base
+from scripts.evaluation import evaluate_week9_perception_control as base
 from src.sim.controller import OracleController
 
 gym.register_envs(gymnasium_robotics)
@@ -52,7 +52,7 @@ def load_estimator():
     # during the previous V2 closed-loop experiment.
     if base.MODEL_PATH.resolve() != V2_CHECKPOINT.resolve():
         raise RuntimeError(
-            f"Expected scripts.evaluate_week9_perception_control.MODEL_PATH "
+            f"Expected scripts.evaluation.evaluate_week9_perception_control.MODEL_PATH "
             f"to point to {V2_CHECKPOINT}; got {base.MODEL_PATH}"
         )
 

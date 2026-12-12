@@ -44,13 +44,13 @@ simulation step
 
 \### Problems / Errors
 
-\- Running `python scripts\\run\_scripted\_robot.py` caused:
+\- Running `python scripts\\simulation\\run\_scripted\_robot.py` caused:
 
 &#x20; `ModuleNotFoundError: No module named 'src'`
 
 \- Fixed it by running the script as a module:
 
-&#x20; `python -m scripts.run\_scripted\_robot`
+&#x20; `python -m scripts.simulation.run\_scripted\_robot`
 
 \- Got a `TabError` from mixing tabs and spaces in `episode\_recorder.py`.
 
@@ -92,7 +92,7 @@ simulation step
 
 \- Added the simulator's gripper velocity (`obs\[20:23]`) to the ground-truth recorder so I could compare both methods from the same experiment.
 
-\- Created `scripts/analyze\_velocity.py` to compare the calculated velocity with the simulator velocity.
+\- Created `scripts/evaluation/analyze\_velocity.py` to compare the calculated velocity with the simulator velocity.
 
 \- Plotted finite-difference X velocity against simulator X velocity.
 
@@ -366,7 +366,7 @@ Test whether filtering makes reconstructed velocity and acceleration more accura
 
 \- `src/reconstruction/filtering.py`
 
-\- `scripts/test\_reproducibility.py`
+\- `scripts/validation/test\_reproducibility.py`
 
 \- `data/raw/EXP-001/ground\_truth.csv`
 

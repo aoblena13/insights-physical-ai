@@ -14,7 +14,7 @@ Virtual IMU supplies an additional synchronized stream. Ground truth provides su
 - `data/`: raw and processed recordings/telemetry.
 - `results/`: saved experiment outputs, including Week 5 episodes, Week 6 reconstruction, Week 7 models and Week 8/9 benchmarks.
 - `docs/weekly-notes/`: weekly records.
-- [Week 8 report](week08-report.md): benchmark setup and results.
+- [Physical-state reconstruction benchmark](insights_week10_deliverables/01_physical_state_reconstruction_benchmark.md): benchmark setup and results.
 - [Final deliverables](insights_week10_deliverables/README.md): research synthesis and proposed capture design.
 
 ## Data flow and timing

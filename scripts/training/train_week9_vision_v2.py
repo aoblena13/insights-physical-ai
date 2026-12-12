@@ -1,7 +1,7 @@
 """Train a new RGB-only gripper estimator from Week 9 demonstrations.
 
 Run from project root:
-    python -m scripts.train_week9_vision_v2
+    python -m scripts.training.train_week9_vision_v2
 
 The original Week 8 checkpoint is never modified.
 """

@@ -62,11 +62,11 @@ latency_ms:
 - 50
 - 100
 sources:
-- scripts/build_week8_fps_dataset.py
-- scripts/build_week8_resolution_dataset.py
-- scripts/build_week8_compression_videos.py
-- scripts/build_week8_missing_frames.py
-- scripts/build_week8_occlusion_dataset.py
-- scripts/build_week8_sensor_rates.py
-- scripts/evaluate_week8_sensor_noise.py
-- scripts/evaluate_week8_latency.py
+- scripts/dataset/build_week8_fps_dataset.py
+- scripts/dataset/build_week8_resolution_dataset.py
+- scripts/dataset/build_week8_compression_videos.py
+- scripts/dataset/build_week8_missing_frames.py
+- scripts/dataset/build_week8_occlusion_dataset.py
+- scripts/dataset/build_week8_sensor_rates.py
+- scripts/evaluation/evaluate_week8_sensor_noise.py
+- scripts/evaluation/evaluate_week8_latency.py

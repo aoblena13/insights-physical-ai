@@ -16,4 +16,4 @@ Record experiment ID, date, Git commit, simulator settings, seed, camera and sen
 6. For sensitivity experiments, record changed factors and fixed conditions; distinguish mean Euclidean error from RMSE and separately trained models from strictly controlled ablations.
 7. For control evaluation, document seed groups, success criteria, controller inputs and any privileged initialization.
 
-See [Week 8 report](week08-report.md) and [final benchmark](insights_week10_deliverables/01_physical_state_reconstruction_benchmark.md). Exact runnable commands and dependency versions remain to be verified from source code.
+See [final benchmark](insights_week10_deliverables/01_physical_state_reconstruction_benchmark.md). Exact runnable commands and dependency versions remain to be verified from source code.

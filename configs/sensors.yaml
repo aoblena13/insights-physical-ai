@@ -19,7 +19,7 @@ sampling_rates_hz:
 - 1
 noise_and_latency_test_rate_hz: 50
 sources:
-- scripts/record_week8_sensor_100hz.py
-- scripts/build_week8_sensor_rates.py
-- scripts/evaluate_week8_sensor_noise.py
-- scripts/evaluate_week8_latency.py
+- scripts/capture/record_week8_sensor_100hz.py
+- scripts/dataset/build_week8_sensor_rates.py
+- scripts/evaluation/evaluate_week8_sensor_noise.py
+- scripts/evaluation/evaluate_week8_latency.py

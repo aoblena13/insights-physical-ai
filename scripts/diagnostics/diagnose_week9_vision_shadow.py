@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 
 from src.sim.controller import OracleController
-from scripts.evaluate_week9_perception_control import (
+from scripts.evaluation.evaluate_week9_perception_control import (
     encode_frame,
     estimate_gripper,
 )

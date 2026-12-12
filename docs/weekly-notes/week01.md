@@ -301,11 +301,11 @@
 
 \- `.gitignore` - Specifies files and folders that Git should not track.
 
-\- `scripts/verify\_install.py` - Verifies that the required Python packages are installed correctly.
+\- `scripts/validation/verify\_install.py` - Verifies that the required Python packages are installed correctly.
 
-\- `scripts/run\_random\_robot.py` - Runs the Fetch robot using random actions.
+\- `scripts/simulation/run\_random\_robot.py` - Runs the Fetch robot using random actions.
 
-\- `scripts/run\_scripted\_robot.py` - Runs controlled robot movements and records trajectory data.
+\- `scripts/simulation/run\_scripted\_robot.py` - Runs controlled robot movements and records trajectory data.
 
 \- `docs/concepts.md` - Records definitions and explanations of important robotics concepts.
 

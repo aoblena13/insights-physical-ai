@@ -9,7 +9,7 @@ import pandas as pd
 import torch
 from PIL import Image
 
-from scripts import evaluate_week8_benchmark_imu as base
+from scripts.evaluation import evaluate_week8_benchmark_imu as base
 
 
 ROOT = Path("results/week8/insights_vs_pristine")

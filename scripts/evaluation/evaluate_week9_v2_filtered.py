@@ -14,7 +14,7 @@ import gymnasium_robotics
 import numpy as np
 import pandas as pd
 
-from scripts import evaluate_week9_perception_control as base
+from scripts.evaluation import evaluate_week9_perception_control as base
 from src.sim.controller import OracleController
 
 gym.register_envs(gymnasium_robotics)

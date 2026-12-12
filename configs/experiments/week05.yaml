@@ -4,4 +4,4 @@ start_seed: 1000
 max_steps: 100
 table_only_goals: true
 output: results/week5/dataset
-source: scripts/generate_week5_dataset.py
+source: scripts/dataset/generate_week5_dataset.py

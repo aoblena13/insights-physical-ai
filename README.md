@@ -17,7 +17,7 @@ conda create -n insights-physical-ai python=3.11 -y
 conda activate insights-physical-ai
 python -m pip install -r requirements.txt
 python -m pip check
-python -m scripts.verify_install
+python -m scripts.validation.verify_install
 ```
 
 The dependency list preserves the recorded package versions except for the machine-specific packaging entry and a Windows platform marker for pywinpty. Installation in a fresh environment has not been verified. PyTorch installation may depend on the available CPU/GPU build. The import check is not a full simulation or reproduction test.
@@ -49,11 +49,11 @@ insights_demo/ Demonstration and associated assets
 
 Selected experiment entry points (run from repository root; consult scripts and notes for prerequisites and existing outputs before rerunning):
 
-- `scripts/generate_week5_dataset.py` — oracle demonstration generation.
-- `scripts/compare_week7_models.py` — model comparison.
-- `scripts/finalize_week8_comparison.py` — final benchmark comparison.
-- `scripts/evaluate_week9_teacher.py` — privileged oracle evaluation.
-- `scripts/evaluate_week9_vision_v3.py` — perception-control evaluation.
+- `scripts/dataset/generate_week5_dataset.py` — oracle demonstration generation.
+- `scripts/evaluation/compare_week7_models.py` — model comparison.
+- `scripts/evaluation/finalize_week8_comparison.py` — final benchmark comparison.
+- `scripts/evaluation/evaluate_week9_teacher.py` — privileged oracle evaluation.
+- `scripts/evaluation/evaluate_week9_vision_v3.py` — perception-control evaluation.
 
 Do not overwrite original results. Use a separate working copy for reproduction runs. Large datasets and model checkpoints may need to be transferred separately from Git. YAML files in `configs/` document the settings; the current Python scripts do not automatically load them.
 
@@ -73,7 +73,7 @@ The above measurements are reported experimental results, not independently reru
 - [Experiment protocol](docs/experiment-protocol.md)
 - [Results index](docs/results.md)
 - [Weekly notes](docs/weekly-notes/)
-- [Week 8 report](docs/week08-report.md)
+- [Physical-state reconstruction benchmark](docs/insights_week10_deliverables/01_physical_state_reconstruction_benchmark.md)
 - [Configuration notes](configs/README.md)
 
 ### Final deliverables

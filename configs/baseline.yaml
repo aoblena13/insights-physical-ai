@@ -7,7 +7,7 @@ max_episode_steps: 100
 table_only_goals_for_oracle: true
 benchmark_seed: 42
 sources:
-- scripts/generate_week5_dataset.py
-- scripts/record_week8_sensor_100hz.py
-- scripts/evaluate_week9_teacher.py
-- scripts/record_insights_day5.py
+- scripts/dataset/generate_week5_dataset.py
+- scripts/capture/record_week8_sensor_100hz.py
+- scripts/evaluation/evaluate_week9_teacher.py
+- scripts/capture/record_insights_day5.py

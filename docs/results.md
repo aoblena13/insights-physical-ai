@@ -13,7 +13,7 @@ Status: summary of reported results, not an independent rerun.
 | INSIGHTS RGB + IMU | 11.9700 | 0.4911 | 13.8175 |
 | INSIGHTS RGB + Actions + IMU | 12.1098 | 0.2815 | 8.8492 |
 
-Actions and IMU improved motion estimates but worsened position RMSE relative to RGB alone. Orientation, object position and event-timing errors were not measured in this comparison. See [Week 8 report](week08-report.md) for sensitivity studies; their mean errors are not interchangeable with these RMSEs.
+Actions and IMU improved motion estimates but worsened position RMSE relative to RGB alone. Orientation, object position and event-timing errors were not measured in this comparison. See [Physical-state reconstruction benchmark](insights_week10_deliverables/01_physical_state_reconstruction_benchmark.md) for sensitivity studies; their mean errors are not interchangeable with these RMSEs.
 
 ## Week 9 control
 

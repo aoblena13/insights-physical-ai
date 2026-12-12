@@ -8,6 +8,6 @@ temporal_frames: 4
 features_per_frame: 512
 temporal_batch_size: 64
 sources:
-- scripts/create_week7_splits.py
-- scripts/build_week8_fps_dataset.py
-- scripts/train_week7_temporal_model.py
+- scripts/dataset/create_week7_splits.py
+- scripts/dataset/build_week8_fps_dataset.py
+- scripts/training/train_week7_temporal_model.py

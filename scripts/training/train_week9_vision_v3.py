@@ -1,7 +1,7 @@
 """Week 9: train an action-assisted gripper estimator (Vision V3).
 
 Run in the project root, from Miniforge Prompt:
-    python -m scripts.train_week9_vision_v3
+    python -m scripts.training.train_week9_vision_v3
 
 Uses exactly the Week 9 V2 episode split and cached ResNet18 features.
 Model inputs: four RGB frame embeddings (2048 features) plus the three

@@ -27,7 +27,7 @@
 - Created `src/sim/controller.py`.
 - Implemented closed-loop control using gripper, block, and target positions.
 - Used proportional control to calculate movement commands.
-- Tested the controller using `scripts/test_oracle_controller.py`.
+- Tested the controller using `scripts/validation/test_oracle_controller.py`.
 
 **Results:**
 - Seed 42 completed successfully in 69 steps.
@@ -43,10 +43,10 @@
 **Goal:** Evaluate the controller across 20 different episodes.
 
 **What I did:**
-- Created `scripts/test_oracle_reliability.py`.
+- Created `scripts/validation/test_oracle_reliability.py`.
 - Tested seeds 1000–1019.
 - Initially achieved 13/20 successful episodes (65%).
-- Created `scripts/diagnose_oracle.py` to investigate failures.
+- Created `scripts/diagnostics/diagnose_oracle.py` to investigate failures.
 - Discovered the simulator sometimes generated elevated targets.
 - Disabled elevated targets using `env.unwrapped.target_in_the_air = False`.
 - Reran all 20 episodes.
@@ -67,7 +67,7 @@
 **Goal:** Reproduce the same robot trajectory using saved action commands.
 
 **What I did:**
-- Created `scripts/test_exact_replay.py`.
+- Created `scripts/validation/test_exact_replay.py`.
 - Ran the oracle controller using seed 1001.
 - Recorded 70 action commands and 71 position states.
 - Reset the simulator to the same initial conditions.
@@ -92,10 +92,10 @@
 **Goal:** Generate 100 successful robot episodes and save their simulation data.
 
 **What I did:**
-- Created `scripts/generate_week5_dataset.py`.
+- Created `scripts/dataset/generate_week5_dataset.py`.
 - Generated 100 episodes using seeds 1000–1099.
 - Saved actions, observations, goals, rewards, and success information.
-- Created `scripts/validate_week5_dataset.py`.
+- Created `scripts/validation/validate_week5_dataset.py`.
 - Validated the structure, dimensions, finite values, and success flags of all 100 episode files.
 
 **Results:**

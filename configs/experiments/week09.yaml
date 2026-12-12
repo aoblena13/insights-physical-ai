@@ -12,5 +12,5 @@ demonstrations:
   - 480
   max_steps: 100
 sources:
-- scripts/evaluate_week9_teacher.py
-- scripts/generate_week9_demonstrations.py
+- scripts/evaluation/evaluate_week9_teacher.py
+- scripts/dataset/generate_week9_demonstrations.py

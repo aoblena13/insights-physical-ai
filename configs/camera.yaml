@@ -23,5 +23,5 @@ week8_virtual_views:
     - 135
     - -89
 sources:
-- scripts/record_week6_episode.py
-- scripts/capture_week8_all_cameras.py
+- scripts/capture/record_week6_episode.py
+- scripts/capture/capture_week8_all_cameras.py

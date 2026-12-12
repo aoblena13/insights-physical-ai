@@ -130,12 +130,12 @@ The main research question is becoming more specific: **more available informati
 - `results/week8/insights_vs_pristine/benchmark_imu_100hz.csv`
 - `results/week8/insights_vs_pristine/benchmark_imu_windows_100hz.npz`
 - `results/week8/insights_vs_pristine/benchmark_four_model_rmse.csv`
-- `scripts/record_week8_benchmark_imu.py`
-- `scripts/build_week8_benchmark_sensor_windows.py`
-- `scripts/train_week8_action_models.py`
-- `scripts/evaluate_week8_action_models.py`
-- `scripts/finalize_week8_comparison.py`
-- `scripts/generate_week8_final_plots.py`
+- `scripts/capture/record_week8_benchmark_imu.py`
+- `scripts/dataset/build_week8_benchmark_sensor_windows.py`
+- `scripts/training/train_week8_action_models.py`
+- `scripts/evaluation/evaluate_week8_action_models.py`
+- `scripts/evaluation/finalize_week8_comparison.py`
+- `scripts/visualization/generate_week8_final_plots.py`
 
 ## Next steps
 
