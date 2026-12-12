@@ -19,7 +19,7 @@ actions = np.load("results/benchmark_actions.npy")
 # INITIALIZE FRAME LOG
 # ----------------------------------
 
-log_file = open("frame_log.csv", "w", newline="")
+log_file = open("results/recording_test/frame_log.csv", "w", newline="")
 csv_writer = csv.writer(log_file)
 
 csv_writer.writerow([
@@ -116,7 +116,7 @@ print("BENCHMARK END")
 
 log_file.close()
 
-print("Frame log saved to frame_log.csv")
+print("Frame log saved to results/recording_test/frame_log.csv")
 
 time.sleep(5)
 
