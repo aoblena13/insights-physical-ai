@@ -1,0 +1,3 @@
+configuration,position_rmse_cm,velocity_rmse_mps,acceleration_rmse_mps2,orientation_error,position_samples,acceleration_samples
+INSIGHTS RGB (sensor-model baseline),11.241564750671387,0.7117207050323486,21.829904556274414,Not measured,97,96
+INSIGHTS RGB + IMU,11.969998359680176,0.49111437797546387,13.817514419555664,Not measured,97,96

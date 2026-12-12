@@ -34,3 +34,12 @@ __pycache__/
 # Windows generated files
 Thumbs.db
 Desktop.ini
+
+# Generated experimental frames
+/results/**/episode_*/**/step_*.png
+
+# Trained reinforcement learning models
+/results/week9/day1/sac_her_teacher.zip
+
+# Temporary audit files
+/untracked_files.txt

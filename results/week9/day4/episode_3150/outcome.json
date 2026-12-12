@@ -1,0 +1,14 @@
+{
+  "seed": 3150,
+  "controller": "OracleController",
+  "goal_configuration": "table_only",
+  "success": true,
+  "steps": 67,
+  "final_goal_error_m": 0.00220723917500086,
+  "final_phase": "done",
+  "failure_reason": "",
+  "video_fps": 25,
+  "video_frames": 68,
+  "imu_hz": 100,
+  "imu_samples": 269
+}

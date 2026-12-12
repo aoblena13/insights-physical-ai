@@ -1,0 +1,5 @@
+configuration,position_rmse_cm,velocity_rmse_mps,acceleration_rmse_mps2,position_samples,velocity_pairs,acceleration_triples,orientation_error
+RGB only,11.323800190007562,0.24408726092035915,2.879928948677156,69,66,63,Not measured
+RGB + Actions,6.339860307664792,0.14248798557063413,2.6775746222499475,69,66,63,Not measured
+RGB + IMU,87.91716445336469,0.567272881221619,3.5739905353103665,69,66,63,Not measured
+RGB + Actions + IMU,30.447141322299835,0.2034770528999027,2.373587649331731,69,66,63,Not measured

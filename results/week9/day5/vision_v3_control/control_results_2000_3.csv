@@ -1,0 +1,4 @@
+seed,success,steps,final_goal_error_m,perception_rmse_cm,estimated_steps,final_phase,failure_reason
+2000,True,67,0.0013781102875764636,1.3028754506919502,64,done,
+2001,True,65,0.002175462003860781,1.5506261777267605,62,done,
+2002,True,72,0.0020288266413840492,1.7178651291466998,69,done,

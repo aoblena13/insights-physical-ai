@@ -1,0 +1,6 @@
+Method,Steps,Position MAE (m),Position RMSE (m),Velocity MAE (m/s),Velocity RMSE (m/s),Acceleration RMSE (m/s²)
+Video only,69,0.10695,0.11324,0.16766,0.26479,3.40565
+Video + Actions,69,0.06002,0.06340,0.10338,0.15640,2.88400
+Video + IMU,69,0.75641,0.87917,0.56262,0.56462,3.64706
+Video + Actions + IMU,69,0.27255,0.30447,0.19462,0.20223,2.34173
+Calibrated Fusion,69,0.00714,0.00776,0.04827,0.06152,2.59157

@@ -1,0 +1,4 @@
+seed,success,steps,final_goal_error_m,final_phase,failure_reason
+2000,True,68,0.0014391669977902775,done,
+2001,True,64,0.001989414246199242,done,
+2002,True,68,0.0021947876948916773,done,

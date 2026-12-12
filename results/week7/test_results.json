@@ -1,0 +1,7 @@
+{
+  "best_epoch": 9,
+  "test_examples": 1002,
+  "test_mse_loss": 0.00027568780933506787,
+  "position_mae_m": 0.026173537597060204,
+  "position_rmse_m": 0.028758710250258446
+}

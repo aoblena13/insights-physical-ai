@@ -1,0 +1,18 @@
+{
+  "single_frame": {
+    "checkpoint_epoch": 38,
+    "test_sequences": 957,
+    "position_mean_cm": 1.9956128597259521,
+    "position_p95_cm": 4.097986698150635,
+    "velocity_mean_mps": 0.13963724672794342,
+    "velocity_p95_mps": 0.35633111000061035
+  },
+  "four_frames": {
+    "checkpoint_epoch": 35,
+    "test_sequences": 957,
+    "position_mean_cm": 2.219092607498169,
+    "position_p95_cm": 4.178468704223633,
+    "velocity_mean_mps": 0.0874667763710022,
+    "velocity_p95_mps": 0.23138415813446045
+  }
+}
