@@ -1,10 +1,36 @@
-# Large generated data and trained models
-data/
-models/
+# Large datasets and trained models
+/data/
+/models/
 
 # Python generated files
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Jupyter generated files
 .ipynb_checkpoints/
+
+# Large experimental assets
+/results/**/*.mp4
+/results/**/*.pt
+/results/**/*.pth
+/results/**/*.npz
+/results/**/images/
+/results/**/reference_frames/
+/results/**/aligned_frames/
+/insights_demo/demo_assets/*.mp4
+
+# Temporary archives and backups
+/docs.zip
+/scripts.zip
+/src.zip
+/docs_backup/
+/project_structure.txt
+
+# Local environments
+.venv/
+.env
+
+# Windows generated files
+Thumbs.db
+Desktop.ini

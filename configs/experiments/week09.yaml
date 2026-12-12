@@ -1,0 +1,16 @@
+# Documentation snapshot of script settings; not loaded by existing scripts.
+teacher_evaluation:
+  controller: OracleController
+  episodes: 100
+  start_seed: 2000
+  max_steps: 100
+  table_only_goals: true
+demonstrations:
+  fps: 25
+  video_size:
+  - 480
+  - 480
+  max_steps: 100
+sources:
+- scripts/evaluate_week9_teacher.py
+- scripts/generate_week9_demonstrations.py

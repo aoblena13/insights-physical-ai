@@ -1,0 +1,25 @@
+# Documentation snapshot of script settings; not loaded by existing scripts.
+virtual_imu:
+  recording_rate_hz: 100
+  dt_s: 0.01
+  site: robot0:grip
+  channels:
+  - ax
+  - ay
+  - az
+  - gx
+  - gy
+  - gz
+sampling_rates_hz:
+- 100
+- 50
+- 25
+- 10
+- 5
+- 1
+noise_and_latency_test_rate_hz: 50
+sources:
+- scripts/record_week8_sensor_100hz.py
+- scripts/build_week8_sensor_rates.py
+- scripts/evaluate_week8_sensor_noise.py
+- scripts/evaluate_week8_latency.py

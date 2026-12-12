@@ -1,0 +1,27 @@
+# Documentation snapshot of script settings; not loaded by existing scripts.
+pristine:
+  width: 480
+  height: 480
+  fps: 25
+week8_virtual_views:
+  lookat:
+  - 1.3
+  - 0.75
+  - 0.45
+  distance: 2.3
+  angles_deg:
+    front:
+    - 90
+    - -30
+    45_degree:
+    - 135
+    - -30
+    side:
+    - 180
+    - -30
+    overhead:
+    - 135
+    - -89
+sources:
+- scripts/record_week6_episode.py
+- scripts/capture_week8_all_cameras.py

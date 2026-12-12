@@ -1,0 +1,13 @@
+# Documentation snapshot of script settings; not loaded by existing scripts.
+split_seed: 42
+episode_counts:
+  train: 70
+  validation: 15
+  test: 15
+temporal_frames: 4
+features_per_frame: 512
+temporal_batch_size: 64
+sources:
+- scripts/create_week7_splits.py
+- scripts/build_week8_fps_dataset.py
+- scripts/train_week7_temporal_model.py

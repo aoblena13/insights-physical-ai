@@ -1,0 +1,72 @@
+# Documentation snapshot of script settings; not loaded by existing scripts.
+fps:
+- 25
+- 20
+- 15
+- 10
+- 5
+square_resolution_px:
+- 480
+- 320
+- 224
+- 160
+- 112
+- 80
+compression:
+  codec: libx264
+  preset: medium
+  pixel_format: yuv420p
+  crf:
+  - 18
+  - 24
+  - 30
+  - 36
+  - 42
+missing_frames:
+  percent:
+  - 1
+  - 5
+  - 10
+  - 20
+  modes:
+  - random
+  - bursty
+  burst_length_frames:
+  - 3
+  - 6
+occlusion:
+  camera: 45_degree
+  levels:
+  - 25
+  - 50
+  - 75
+  - 100
+sensor_rates_hz:
+- 100
+- 50
+- 25
+- 10
+- 5
+- 1
+noise_std_fraction_of_training_std:
+  perfect: 0.0
+  low: 0.05
+  medium: 0.2
+  high: 0.5
+noise_trials: 5
+latency_ms:
+- 0
+- 5
+- 10
+- 25
+- 50
+- 100
+sources:
+- scripts/build_week8_fps_dataset.py
+- scripts/build_week8_resolution_dataset.py
+- scripts/build_week8_compression_videos.py
+- scripts/build_week8_missing_frames.py
+- scripts/build_week8_occlusion_dataset.py
+- scripts/build_week8_sensor_rates.py
+- scripts/evaluate_week8_sensor_noise.py
+- scripts/evaluate_week8_latency.py

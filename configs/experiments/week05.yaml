@@ -1,0 +1,7 @@
+# Documentation snapshot of script settings; not loaded by existing scripts.
+episodes: 100
+start_seed: 1000
+max_steps: 100
+table_only_goals: true
+output: results/week5/dataset
+source: scripts/generate_week5_dataset.py
